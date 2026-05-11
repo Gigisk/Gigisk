@@ -17,9 +17,9 @@
 
 ## 👋 About Me
 
-I build full-stack software systems end-to-end — Computer Science student at **Brooklyn College**, currently focused on **quantitative trading infrastructure** and full-stack web development.
+I build full-stack software systems end-to-end — Computer Science student at **Brooklyn College**, currently shipping **TradeTrack**, a multi-broker trading SaaS (Node.js + React + MongoDB) with real-time copy-trading, and a separate quantitative trading platform for CME futures.
 
-Comfortable across **Python**, **JavaScript/TypeScript**, and **C#/.NET**. Strong interest in real-time systems, event-driven architectures, and data-intensive applications.
+Comfortable across **Node.js**, **Python**, **C#/.NET**, and **React**. Strong interest in real-time architectures, third-party API integration, and data-intensive applications.
 
 📍 Brooklyn, NY · 📚 B.S. Computer Science (Expected 2027) · 💼 Open to internships & junior SWE roles
 
@@ -27,15 +27,17 @@ Comfortable across **Python**, **JavaScript/TypeScript**, and **C#/.NET**. Stron
 
 ## 🚀 What I'm Building
 
+### 🔹 TradeTrack — Trade Journal, Bot & Copy-Trading SaaS *(in development)*
+Full-stack trading SaaS for futures traders. Three-module platform: webhook bot, real-time trade copier, and journaling dashboard. **14,000+ lines of backend code** with two integrated broker APIs (TopStep ProjectX & Tradovate), full real-time architecture (Socket.io + Microsoft SignalR + WebSocket), JWT/OAuth auth, and encrypted credential storage. Trade copier engine polls leader account at 1Hz, computes position-delta actions, and replicates fills to followers in under 2 seconds.
+
+`Node.js` · `Express 5` · `MongoDB` · `React 19` · `Tailwind` · `Socket.io` · `SignalR` · `JWT` · `OAuth`
+
+[Landing page →](https://github.com/Gigisk/tradetrack-landing)
+
 ### 🔹 Quantitative Trading Platform *(in development)*
-Full-stack live-trading platform for CME futures (NQ, ES, YM). Ingests market data from a custom C#/.NET bridge over TCP WebSocket into a FastAPI backend, with a React frontend rendering 6 custom orderflow indicators on a canvas layer. Includes a 3-layer AI signal engine combining rule-based features, a Transformer model, and LLM reasoning.
+Full-stack live-trading platform for CME futures (NQ, ES, YM). Ingests 100K+ tick events/day from a custom C#/.NET bridge over TCP WebSocket into a FastAPI backend, with a React frontend rendering 6 custom orderflow indicators on a canvas layer. Includes a 3-layer AI signal engine combining rule-based features, a Transformer model, and LLM reasoning.
 
 `Python` · `FastAPI` · `React` · `SQLite` · `C# / .NET 8` · `WebSocket`
-
-### 🔹 [TradeTrack](https://github.com/Gigisk/tradetrack-landing) — Trade Journal & Copy-Trading Product
-Landing page for a futures trader journaling and copy-trading service. Integrates with NinjaTrader, Tradovate, TopStep, and Kinetick data feeds. Deployed on GitHub Pages with automated CI/CD.
-
-`HTML` · `CSS` · `JavaScript` · `GitHub Pages` · `GitHub Actions`
 
 ### 🔹 [Simple MERN Store](https://github.com/Gigisk/simple-mern-store) — Full-Stack Web App
 Full-stack MERN application with complete CRUD operations on a product inventory, modern state management with Zustand, and dark/light theme toggle.
@@ -52,13 +54,22 @@ Object-oriented terminal-based CRUD system for managing room inventory and custo
 ## 🛠 Tech Stack
 
 #### Languages
-[![](https://skillicons.dev/icons?i=python,js,ts,cs,cpp,java,html,css)](https://skillicons.dev)
+[![](https://skillicons.dev/icons?i=js,ts,python,cs,cpp,java,html,css)](https://skillicons.dev)
 
 #### Backend & Frontend
-[![](https://skillicons.dev/icons?i=fastapi,nodejs,express,react,vite,dotnet)](https://skillicons.dev)
+[![](https://skillicons.dev/icons?i=nodejs,express,fastapi,react,tailwind,vite,dotnet)](https://skillicons.dev)
 
 #### Databases & Tools
 [![](https://skillicons.dev/icons?i=mongodb,sqlite,mysql,git,github,vscode,bash,npm)](https://skillicons.dev)
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Gigisk&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gigisk&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
+</p>
 
 ---
 
