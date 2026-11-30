@@ -58,7 +58,8 @@ A 12-stage pipeline that turns a single-camera UFC broadcast into tracked fighte
 camera geometry, floor positions and fight events.
 - Fine-tuned **six models**; median 3D joint error cut from 6.2 to **4.9 cm** on unseen sequences
 - Keeps fighter identity through clinches and ground work: **99.1%** in testing
-- Control time within 20 s of official UFCStats on **90% of 208 fighter-rounds** (r = 0.985) · **2,700+ tests**
+- Control time within 20 s of official UFCStats on **90% of 208 fighter-rounds** (r = 0.985)
+- Strike counts within 15% of the official count on **83.3%** of rounds in 5 sealed exam fights · **2,900+ tests**
 
 `Python` · `PyTorch` · `ONNX Runtime / TensorRT` · `OpenCV` · `SAM 3` · `DINOv3` · `RTMPose` · `three.js`
 
