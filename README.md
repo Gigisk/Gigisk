@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=160&section=header&text=Giorgi%20Tchintcharauli&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Quantitative%20Systems&descSize=16&descAlignY=60"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=160&section=header&text=Giorgi%20Tchintcharauli&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Trading%20Systems%20%7C%20Computer%20Vision%20%7C%20Full-Stack&descSize=16&descAlignY=60"/>
 </p>
 
 <p align="center">
@@ -17,50 +17,76 @@
 
 ## 👋 About Me
 
-I build full-stack software systems end-to-end — Computer Science student at **Brooklyn College**, currently shipping **TradeTrack**, a multi-broker trading SaaS (Node.js + React + MongoDB) with real-time copy-trading, and a separate quantitative trading platform for CME futures.
+I'm a Computer Science student at **Brooklyn College** and co-founder of **Edge Capital Research LLC**. I like building
+systems that run on their own and can be checked against real data: a live futures trading stack, a computer-vision
+pipeline for UFC fights, and an automated short-form video studio.
 
-Comfortable across **Node.js**, **Python**, **C#/.NET**, and **React**. Strong interest in real-time architectures, third-party API integration, and data-intensive applications.
+I design each system, write the tests, and build with AI coding agents (Claude Code, Codex). Nothing counts as done
+until it matches a reference: production against research, models against data they never saw, stats against
+official numbers.
 
-📍 Brooklyn, NY · 📚 B.S. Computer Science (Expected 2027) · 💼 Open to internships & junior SWE roles
+📍 Brooklyn, NY · 📚 B.S. Computer Science (June 2027) · 💼 Open to 2027 new-grad SWE / ML roles
 
 ---
 
 ## 🚀 What I'm Building
 
-### 🔹 TradeTrack — Trade Journal, Bot & Copy-Trading SaaS *(in development)*
-Full-stack trading SaaS for futures traders. Three-module platform: webhook bot, real-time trade copier, and journaling dashboard. **14,000+ lines of backend code** with two integrated broker APIs (TopStep ProjectX & Tradovate), full real-time architecture (Socket.io + Microsoft SignalR + WebSocket), JWT/OAuth auth, and encrypted credential storage. Trade copier engine polls leader account at 1Hz, computes position-delta actions, and replicates fills to followers in under 2 seconds.
+### 🔹 TradeTrack: Trading Journal, Copy Trader & Prop-Firm Automation
+Full-stack trading app for futures traders: trade journal, real-time trade copier, TradingView webhook bot, and a
+Book Router that sends signals to prop-firm accounts as broker orders (Tradovate, TopstepX).
+- Rules engine for **7 prop firms and 17 account types**: trailing drawdowns, daily loss limits, consistency rules, payouts
+- Reads the position fresh from the broker before every order; fills reconciled with the broker to the cent
+- Its plan engine matches the research simulator on **900 of 900** simulated years · **350+ automated tests**
 
-`Node.js` · `Express 5` · `MongoDB` · `React 19` · `Tailwind` · `Socket.io` · `SignalR` · `JWT` · `OAuth`
+`Node.js` · `Express` · `MongoDB` · `React` · `Socket.io` · `SignalR` · `Docker` · `JWT` · `OAuth`
 
 [Landing page →](https://github.com/Gigisk/tradetrack-landing)
 
-### 🔹 Quantitative Trading Platform *(in development)*
-Full-stack live-trading platform for CME futures (NQ, ES, YM). Ingests 100K+ tick events/day from a custom C#/.NET bridge over TCP WebSocket into a FastAPI backend, with a React frontend rendering 6 custom orderflow indicators on a canvas layer. Includes a 3-layer AI signal engine combining rule-based features, a Transformer model, and LLM reasoning.
+### 🔹 Quantitative Trading Platform: CME Futures Data, Signals & Research
+Live platform for NQ, ES, YM and gold, running **24/7 on my own Ubuntu server since August 2026**.
+- Turns the live trade feed into 1-minute bars, large-trade and footprint tables (8 months of order flow, 10+ GB)
+- Key-level engine finds support and resistance from order flow, drawn on a custom canvas chart
+- Live signals match the research backtest trade for trade (**598 of 598**)
+- Research with pre-registered hypotheses, permutation tests, Holm correction and out-of-sample splits
 
-`Python` · `FastAPI` · `React` · `SQLite` · `C# / .NET 8` · `WebSocket`
+`Python` · `FastAPI` · `React` · `SQLite` · `pandas` · `WebSocket` · `Linux / systemd`
 
-### 🔹 [Simple MERN Store](https://github.com/Gigisk/simple-mern-store) — Full-Stack Web App
-Full-stack MERN application with complete CRUD operations on a product inventory, modern state management with Zustand, and dark/light theme toggle.
+### 🔹 Fighter Analyzer: Computer Vision for UFC Broadcasts
+A 12-stage pipeline that turns a single-camera UFC broadcast into tracked fighters, 2D and 3D pose, cage and
+camera geometry, floor positions and fight events.
+- Fine-tuned **six models**; median 3D joint error cut from 6.2 to **4.9 cm** on unseen sequences
+- Keeps fighter identity through clinches and ground work: **99.1%** in testing
+- Control time within 20 s of official UFCStats on **90% of 208 fighter-rounds** (r = 0.985) · **2,700+ tests**
 
-`React` · `Chakra UI` · `Zustand` · `Node.js` · `Express` · `MongoDB`
+`Python` · `PyTorch` · `ONNX Runtime / TensorRT` · `OpenCV` · `SAM 3` · `DINOv3` · `RTMPose` · `three.js`
 
-### 🔹 [Hotel Management System](https://github.com/Gigisk/Hotel-Management)
-Object-oriented terminal-based CRUD system for managing room inventory and customers with persistent file storage.
+### 🔹 Clipper: Automated Short-Form Video Studio
+Self-hosted studio that turns long videos into vertical shorts: GPU speech-to-text, LLM clip selection with
+failover across providers, one FFmpeg pass per clip (face-aware framing, word-timed captions, music levelled
+under the voice), and a review queue. **1,300+ automated tests.**
 
-`C++` · `OOP` · `File I/O` · `Make`
+`Python` · `FastAPI` · `FFmpeg` · `faster-whisper` · `OpenCV` · `LLM APIs`
+
+> 🔒 Source code for these projects is private (the trading projects are company IP). Happy to walk through
+> the code on a call.
+
+<sub>Earlier projects: [Simple MERN Store](https://github.com/Gigisk/simple-mern-store) · [Hotel Management (C++)](https://github.com/Gigisk/Hotel-Management) · [Snowball Dodge (C++ game)](https://github.com/Gigisk/Dodge-Snowball)</sub>
 
 ---
 
 ## 🛠 Tech Stack
 
 #### Languages
-[![](https://skillicons.dev/icons?i=js,ts,python,cs,cpp,java,html,css)](https://skillicons.dev)
+[![](https://skillicons.dev/icons?i=py,js,cpp,bash)](https://skillicons.dev)
+
+#### ML, Computer Vision & Video
+[![](https://skillicons.dev/icons?i=pytorch,opencv,ffmpeg,threejs,unreal)](https://skillicons.dev)
 
 #### Backend & Frontend
-[![](https://skillicons.dev/icons?i=nodejs,express,fastapi,react,tailwind,vite,dotnet)](https://skillicons.dev)
+[![](https://skillicons.dev/icons?i=fastapi,nodejs,express,react,vite,tailwind)](https://skillicons.dev)
 
-#### Databases & Tools
-[![](https://skillicons.dev/icons?i=mongodb,sqlite,mysql,git,github,vscode,bash,npm)](https://skillicons.dev)
+#### Databases & Infrastructure
+[![](https://skillicons.dev/icons?i=mongodb,sqlite,docker,linux,nginx,git,github)](https://skillicons.dev)
 
 ---
 
