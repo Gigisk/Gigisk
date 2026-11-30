@@ -31,7 +31,7 @@ official numbers.
 
 ## 🚀 What I'm Building
 
-### 🔹 TradeTrack: Trading Journal, Copy Trader & Prop-Firm Automation
+### 🔹 [TradeTrack](https://github.com/Gigisk/tradetrack): Trading Journal, Copy Trader & Prop-Firm Automation
 Full-stack trading app for futures traders: trade journal, real-time trade copier, TradingView webhook bot, and a
 Book Router that sends signals to prop-firm accounts as broker orders (Tradovate, TopstepX).
 - Rules engine for **7 prop firms and 17 account types**: trailing drawdowns, daily loss limits, consistency rules, payouts
@@ -40,9 +40,9 @@ Book Router that sends signals to prop-firm accounts as broker orders (Tradovate
 
 `Node.js` · `Express` · `MongoDB` · `React` · `Socket.io` · `SignalR` · `Docker` · `JWT` · `OAuth`
 
-[Landing page →](https://github.com/Gigisk/tradetrack-landing)
+[Screenshots & architecture →](https://github.com/Gigisk/tradetrack) · [Landing page →](https://github.com/Gigisk/tradetrack-landing)
 
-### 🔹 Quantitative Trading Platform: CME Futures Data, Signals & Research
+### 🔹 [Quantitative Trading Platform](https://github.com/Gigisk/futures-trading-platform): CME Futures Data, Signals & Research
 Live platform for NQ, ES, YM and gold, running **24/7 on my own Ubuntu server since August 2026**.
 - Turns the live trade feed into 1-minute bars, large-trade and footprint tables (8 months of order flow, 10+ GB)
 - Key-level engine finds support and resistance from order flow, drawn on a custom canvas chart
@@ -51,7 +51,9 @@ Live platform for NQ, ES, YM and gold, running **24/7 on my own Ubuntu server si
 
 `Python` · `FastAPI` · `React` · `SQLite` · `pandas` · `WebSocket` · `Linux / systemd`
 
-### 🔹 Fighter Analyzer: Computer Vision for UFC Broadcasts
+[Screenshots & architecture →](https://github.com/Gigisk/futures-trading-platform)
+
+### 🔹 [Fighter Analyzer](https://github.com/Gigisk/fighter-analyzer): Computer Vision for UFC Broadcasts
 A 12-stage pipeline that turns a single-camera UFC broadcast into tracked fighters, 2D and 3D pose, cage and
 camera geometry, floor positions and fight events.
 - Fine-tuned **six models**; median 3D joint error cut from 6.2 to **4.9 cm** on unseen sequences
@@ -60,12 +62,16 @@ camera geometry, floor positions and fight events.
 
 `Python` · `PyTorch` · `ONNX Runtime / TensorRT` · `OpenCV` · `SAM 3` · `DINOv3` · `RTMPose` · `three.js`
 
-### 🔹 Clipper: Automated Short-Form Video Studio
-Self-hosted studio that turns long videos into vertical shorts: GPU speech-to-text, LLM clip selection with
-failover across providers, one FFmpeg pass per clip (face-aware framing, word-timed captions, music levelled
-under the voice), and a review queue. **1,300+ automated tests.**
+[3D renders, results & architecture →](https://github.com/Gigisk/fighter-analyzer)
+
+### 🔹 [Clipper](https://github.com/Gigisk/clipper): Automated Short-Form Video Studio
+Self-hosted studio that turns long videos into vertical shorts and makes original narrated Shorts: GPU
+speech-to-text, LLM clip selection with failover across providers, one FFmpeg pass per clip (face-aware framing,
+word-timed captions, music levelled under the voice), and a review queue. **2,700+ automated tests.**
 
 `Python` · `FastAPI` · `FFmpeg` · `faster-whisper` · `OpenCV` · `LLM APIs`
+
+[Example videos & studio screens →](https://github.com/Gigisk/clipper)
 
 > 🔒 Source code for these projects is private (the trading projects are company IP). Happy to walk through
 > the code on a call.
