@@ -17,15 +17,15 @@
 
 ## 👋 About Me
 
-I'm a Computer Science student at **Brooklyn College** and co-founder of **Edge Capital Research LLC**. I like building
-systems that run on their own and can be checked against real data: a live futures trading stack, a computer-vision
-pipeline for UFC fights, and an automated short-form video studio.
+I'm Giorgi, a developer in Brooklyn and co-founder of **Edge Capital Research LLC**. I like building systems that run
+on their own and can be checked against real data: a live futures trading stack, a computer-vision pipeline for UFC
+fights, and an automated short-form video studio.
 
 I design each system, write the tests, and build with AI coding agents (Claude Code, Codex). Nothing counts as done
 until it matches a reference: production against research, models against data they never saw, stats against
 official numbers.
 
-📍 Brooklyn, NY · 📚 B.S. Computer Science (June 2027) · 💼 Open to 2027 new-grad SWE / ML roles
+📍 Brooklyn, NY · 💼 Open to software engineering, ML / computer vision and trading-tech roles
 
 ---
 
