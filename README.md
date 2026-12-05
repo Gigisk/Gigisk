@@ -47,6 +47,8 @@ a drawdown simulator, a signal router and a rule-mining noise test, all running 
 ## 🚀 What I'm Building
 
 ### 🔹 [Fighter Analyzer](https://github.com/Gigisk/fighter-analyzer): Computer Vision for UFC Broadcasts
+<a href="https://github.com/Gigisk/fighter-analyzer"><img src="https://raw.githubusercontent.com/Gigisk/fighter-analyzer/main/assets/fighter-analyzer-demo.gif" width="600" alt="Fighter Analyzer demo: skeletons read off one TV camera, the same fighters rebuilt in 3D, then the camera moved around them"/></a>
+
 A 12-stage pipeline that turns a single-camera UFC broadcast into tracked fighters, 2D and 3D pose, cage and
 camera geometry, floor positions and fight events.
 - Fine-tuned **six models**; median 3D joint error cut from 6.2 to **4.9 cm** on unseen sequences
@@ -56,9 +58,11 @@ camera geometry, floor positions and fight events.
 
 `Python` · `PyTorch` · `ONNX Runtime / TensorRT` · `OpenCV` · `SAM 3` · `DINOv3` · `RTMPose` · `three.js`
 
-[3D renders, results & architecture →](https://github.com/Gigisk/fighter-analyzer)
+[Demo video, 3D renders, results & architecture →](https://github.com/Gigisk/fighter-analyzer)
 
 ### 🔹 [TradeTrack](https://github.com/Gigisk/tradetrack): Multi-Account Execution, Rules Engine & Journal
+<a href="https://github.com/Gigisk/tradetrack"><img src="https://raw.githubusercontent.com/Gigisk/tradetrack/main/assets/tradetrack-demo.gif" width="600" alt="TradeTrack on made-up demo data: eight accounts, the live signals feed and which accounts took each signal, with money amounts blurred"/></a>
+
 Full-stack app that routes one signal to many funded futures accounts as real broker orders, copies trades, turns
 TradingView alerts into bracket orders, and keeps a journal reconciled with the broker.
 - Rules engine for funded-account programs: trailing drawdowns, daily loss limits, consistency rules, payouts, news blackouts
@@ -67,9 +71,11 @@ TradingView alerts into bracket orders, and keeps a journal reconciled with the 
 
 `Node.js` · `Express` · `MongoDB` · `React` · `Socket.io` · `SignalR` · `Docker` · `OAuth`
 
-[Screens & architecture →](https://github.com/Gigisk/tradetrack) · [Product page with live demos →](https://gigisk.github.io/tradetrack-landing/)
+[Demo video, screens & architecture →](https://github.com/Gigisk/tradetrack) · [Product page with live demos →](https://gigisk.github.io/tradetrack-landing/)
 
 ### 🔹 [Order-Flow Trading Platform](https://github.com/Gigisk/futures-trading-platform): Live CME Futures Data, Key Levels & Research
+<a href="https://github.com/Gigisk/futures-trading-platform"><img src="https://raw.githubusercontent.com/Gigisk/futures-trading-platform/main/assets/platform-demo.gif" width="600" alt="The live trading platform: NQ and ES charts with key levels across timeframes"/></a>
+
 Live platform for NQ, ES, YM and gold, running **24/7 on my own Ubuntu server since August 2026**.
 - A collector writes every trade into 1-minute bars, large-trade, footprint and depth tables (**66 GB** collected)
 - A key-level engine marks where buyers or sellers defended, drawn on a custom canvas chart; **3,000+** live levels logged with full audit trails
@@ -78,16 +84,18 @@ Live platform for NQ, ES, YM and gold, running **24/7 on my own Ubuntu server si
 
 `Python` · `FastAPI` · `React` · `Canvas` · `SQLite` · `pandas` · `WebSocket` · `Linux / systemd`
 
-[Live chart, examples & architecture →](https://github.com/Gigisk/futures-trading-platform)
+[Demo video, live chart, examples & architecture →](https://github.com/Gigisk/futures-trading-platform)
 
 ### 🔹 [Clipper](https://github.com/Gigisk/clipper): Automated Short-Form Video Studio
+<a href="https://github.com/Gigisk/clipper"><img src="https://raw.githubusercontent.com/Gigisk/clipper/main/assets/clipper-demo.gif" width="600" alt="Clipper demo: finished vertical Shorts the studio made, from animated lessons to narrated history edits"/></a>
+
 Self-hosted studio that turns long videos into vertical shorts and makes original narrated Shorts: GPU
 speech-to-text, LLM clip selection with failover across providers, one FFmpeg pass per clip (face-aware framing,
 word-timed captions, music levelled under the voice), and a review queue. **2,700+ automated tests.**
 
 `Python` · `FastAPI` · `FFmpeg` · `faster-whisper` · `OpenCV` · `LLM APIs`
 
-[Example videos & studio screens →](https://github.com/Gigisk/clipper)
+[Demo video, example videos & studio screens →](https://github.com/Gigisk/clipper)
 
 **Open source: [snoopcheck](https://github.com/Gigisk/snoopcheck)**, a small Python library that tests whether the best of many backtest rules
 is just luck (a family-wise permutation test with a split-half check, NumPy only, with tests).
